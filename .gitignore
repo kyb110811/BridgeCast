@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# AI models and external builds
+models/
+piper_models/
+piper_linux/
+whisper.cpp/
+*.onnx
+*.bin
+*.pt
+*.pth
+*.gguf
+*.safetensors
+
+# Generated audio and evaluation data
+output/
+tts_*/
+test_audio/
+cida_inputs/
+cida_outputs/
+*.wav
+*.pcm
+*.log
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
